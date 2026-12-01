@@ -11,3 +11,5 @@ python3 kalkulator.py
 
 - Penjumlahan, pengurangan, perkalian, dan pembagian
 - Perpangkatan
+- Modulus
+- Akar kuadrat
