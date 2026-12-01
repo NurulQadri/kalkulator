@@ -1,5 +1,5 @@
 # Kalkulator Sederhana
-Proyek Latihan Praktikum Git.
+Proyek Latihan Praktikum Git (kelompok Informatika).
 
 ## Cara Menjalankan
 
