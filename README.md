@@ -6,3 +6,7 @@ Proyek Latihan Praktikum Git.
 ```
 python3 kalkulator.py
 ```
+
+## Fitur
+
+- Penjumlahan dan pengurangan
